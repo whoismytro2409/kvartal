@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='kvartal-1-0', FILES=['./index.html','./style.css','./game.js','./levels.js','./engine.js','./render.js','./sound.js','./manifest.webmanifest','./brand.svg','./title-graphic.svg','./icon-192.png','./icon-512.png'];
+const CACHE='kvartal-2-0', FILES=['./index.html','./style.css','./game.js','./levels.js','./cities.js','./traffic.js','./sandbox.js','./sandbox.css','./engine.js','./render.js','./sound.js','./manifest.webmanifest','./brand.svg','./title-graphic.svg','./icon-192.png','./icon-512.png'];
 const scope=new URL(self.registration.scope);
 const url=f=>new URL(f,scope);
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(FILES.map(f=>new Request(url(f),{cache:'reload'})));await self.skipWaiting()})()));
