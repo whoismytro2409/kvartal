@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Квартал">
+  <rect width="192" height="192" rx="44" fill="#16473f"/>
+  <g transform="translate(28 28)">
+    <rect x="0" y="0" width="53" height="53" rx="10" fill="#fff5df"/>
+    <rect x="83" y="0" width="53" height="53" rx="10" fill="#e6bb5f"/>
+    <rect x="0" y="83" width="53" height="53" rx="10" fill="#94bda5"/>
+    <rect x="83" y="83" width="53" height="53" rx="10" fill="#fff5df"/>
+    <path d="M15 53V39a12 12 0 0 1 12-12h11M98 53V24h23M15 110h23v26M98 136v-23h38" fill="none" stroke="#17483f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+    <path d="M7 68h45q16 0 16-16V7" fill="none" stroke="#e87962" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="7" cy="68" r="6" fill="#fff5df" stroke="#e87962" stroke-width="4"/>
+    <circle cx="68" cy="7" r="6" fill="#fff5df" stroke="#e87962" stroke-width="4"/>
+    <path d="M83 68h7m7 0h7m7 0h7m7 0h7M68 83v7m0 7v7m0 7v7m0 7v7" stroke="#fff5df" stroke-width="3.3" stroke-linecap="round" opacity=".76"/>
+  </g>
+</svg>

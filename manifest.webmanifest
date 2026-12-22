@@ -1,0 +1,17 @@
+{
+  "id":"./",
+  "name":"Квартал — маленькі зміни, зручніше місто",
+  "short_name":"Квартал",
+  "description":"Мобільна урбаністична головоломка з симуляцією пішохідних і транспортних маршрутів.",
+  "lang":"uk",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "orientation":"any",
+  "theme_color":"#14514E",
+  "background_color":"#F4F0E5",
+  "icons":[
+    {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
